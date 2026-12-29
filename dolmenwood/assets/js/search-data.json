@@ -540,7 +540,7 @@
   },"77": {
     "doc": "Event Die Tables",
     "title": "Event Die Tables",
-    "content": ". | Exploration Turn | Travel Watch | Downtime . | Complications | Trends | . | . After each Turn, Watch, or Downtime, an Event Die is rolled to determine events or complications that occur while characters take their action. The general structure is: . | Encounter: Encounter an NPC or Monster. | Clue: Signs of a future encounter, or a hint towards a secret. | Resource Use: Lights dim, the party must eat a ration, etc. | Local Effect: An effect occurs particular to the region the party is in. | Free From Effect: Silence for now… | . Certain conditions may modify the number of positive or negative event die rolled. For positive event die, roll all die and take the highest result. For negative event die, roll all die and take the lowest result. A positive and negative event die cancel one another out. The effect of the event die may be ignored if it does not make sense for the circumstances. ",
+    "content": ". | Exploration Turn | Travel Watch | Downtime . | Complications | Trends | . | . ",
     "url": "/dolmenwood/resources/event-die-tables/",
     
     "relUrl": "/resources/event-die-tables/"
