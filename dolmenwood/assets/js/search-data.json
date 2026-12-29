@@ -239,7 +239,7 @@
   },"34": {
     "doc": "Core Rules",
     "title": "Example Resolutions",
-    "content": ". | If players wish to climb a tree in calm conditions, no Check may be required. In more tense situations, a Dexterity Save may be required to succeed. Failed the Save results in the character falling halfway through making the climb. | A stuck door that is unlocked but obstructed so that it cannot be opened without force may be shoulder barged with a successful Str Save. The Referee should warn the player if this will produce a loud noise. Similarly, a Locked door may be broken open with an axe or crowbar with a successful Str Save. Alternatively a Locked Door may be picked by someone who brought a lockpicking set. Or a wizard may have a magic spell to unlock the door (likely with no roll required to succeed). | . ",
+    "content": ". | If players wish to climb a tree in calm conditions, no Check may be required. In more tense situations, a DEX Check may be required to succeed. Failing the Check results in the character falling halfway through making the climb. | A stuck door that is unlocked but obstructed so that it cannot be opened without force may be shoulder barged with a successful STR Check. The Referee should warn the player if this will produce a loud noise. Similarly, a Locked door may be broken open with an axe or crowbar with a successful STR Check. Alternatively a Locked Door may be picked by someone who brought a lockpicking set. Or a wizard may have a magic spell to unlock the door (likely with no roll required to succeed). | . ",
     "url": "/dolmenwood/rules/core-rules/#example-resolutions",
     
     "relUrl": "/rules/core-rules/#example-resolutions"
