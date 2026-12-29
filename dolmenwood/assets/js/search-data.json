@@ -218,7 +218,7 @@
   },"31": {
     "doc": "Core Rules",
     "title": "Game Procedure",
-    "content": ". | The GM Describes a situation. | You Ask Questions to clarify the situation, then Declare your character’s actions. | The GM Judges the actions and tells you the odds of success, using game mechanics or a ruling. You choose to commit to the action, or alter your approach to tip the odds in their favor. | The action is Resolved, then Time Passes. Time is divided into discrete segments called Rounds (~10 Seconds), Turns (~10 minutes), Watches (~4 Hours), and Downtimes (~1 Month). An Event Die is rolled, to determine events and complications which happen while players are taking actions. | . ",
+    "content": ". | The GM Describes a situation. | You Ask Questions to clarify the situation, then Declare your character’s actions. | The GM Judges the actions and tells you the odds of success, using game mechanics or a ruling. You choose to commit to the action, or alter your approach to tip the odds in their favor. | The action is Resolved, then Time Passes. Time is divided into discrete segments called Rounds (~10 Seconds), Turns (~10 minutes), Watches (~4 Hours), and Downtimes (between a few days and a month). An Event Die is rolled, to determine events and complications which happen while players are taking actions. | . ",
     "url": "/dolmenwood/rules/core-rules/#game-procedure",
     
     "relUrl": "/rules/core-rules/#game-procedure"
@@ -274,7 +274,7 @@
   },"39": {
     "doc": "Core Rules",
     "title": "Event Die",
-    "content": "After each Turn, Watch, or Downtime, an Event Die is rolled to determine events or complications that occur while characters take their action. The general structure is: . | Encounter | Clue | Resource Use | Local Effect | Free From Effect | . Certain conditions may modify the number of positive or negative event die rolled. For positive event die, roll all die and take the highest result. For negative event die, roll all die and take the lowest result. A positive and negative event die cancel one another out. The effect of the event die may be ignored if it does not make sense for the circumstances. Potential Tables for each turn type can be found in the resources section. ",
+    "content": "After each Turn, Watch, or Downtime, an Event Die is rolled to determine events or complications that occur while characters take their action. The general structure is: . | Encounter: Encounter an NPC or Monster. | Clue: Signs of a future encounter, or a hint towards a secret. | Resource Use: Lights dim, the party must eat a ration, etc. | Local Effect: An effect occurs particular to the region the party is in. | Free From Effect: Silence for now… | . Certain conditions may modify the number of positive or negative event die rolled. For positive event die, roll all die and take the highest result. For negative event die, roll all die and take the lowest result. A positive and negative event die cancel one another out. The effect of the event die may be ignored if it does not make sense for the circumstances. Potential Tables for each turn type can be found in the resources section. ",
     "url": "/dolmenwood/rules/core-rules/#event-die",
     
     "relUrl": "/rules/core-rules/#event-die"
@@ -435,7 +435,7 @@
   },"62": {
     "doc": "Core Rules",
     "title": "Overland Travel",
-    "content": ". | At the beginning of the day, determine Travel Points, equal to the minimum numnber of Stowed Inventory Slots of members of the party (and NPCs). | A party may push itself to travel extra distance in a day, gaining a 50% increase in Travel Points. They must then rest for a full day or become exhausted. | . | Travel points limit the number of watches per day that may be spent travelling between hexes and thoroughly searching them. The number of travel points to move out of a hex is based on the terrain of the hex (Light terrain and roads cost 2 travel points, Moderate terrain costs 4 travel points, Difficult terrain costs 6 travel points). | Watches may also be spent setting up camp, hunting, and foraging, amonst other activities. | Each day, make a roll to determine if the party gets lost at some point in the day (at the GMs discretion). There is no chance of getting lost when travelling along roads. | . ",
+    "content": ". | At the beginning of the day, determine Travel Points, equal to the minimum numnber of Stowed Inventory Slots of members of the party (and NPCs). | A party may push itself to travel extra distance in a day, gaining a 50% increase in Travel Points. They must then rest for a Downtime or become exhausted. | . | Travel points limit the number of watches per day that may be spent travelling between hexes and thoroughly searching them. The number of travel points to move out of a hex is based on the terrain of the hex (Light terrain and roads cost 2 travel points, Moderate terrain costs 4 travel points, Difficult terrain costs 6 travel points). | Watches may also be spent setting up camp, hunting, and foraging, amonst other activities. | Each day, make a roll to determine if the party gets lost at some point in the day (at the GMs discretion). There is no chance of getting lost when travelling along roads. | . ",
     "url": "/dolmenwood/rules/core-rules/#overland-travel",
     
     "relUrl": "/rules/core-rules/#overland-travel"
